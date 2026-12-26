@@ -272,3 +272,5 @@ The spec said to decide, record, and keep going. Each decision below was taken w
 ## License
 
 MIT
+
+Made by [Albert Gabor](https://alberyt.xyz/).
